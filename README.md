@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Steven Baltodano · Full Stack Developer"/>
+<img src="./banner.svg?v=2" width="100%" alt="Steven Baltodano · Full Stack Developer"/>
 
 
 <a href="https://stevenbaltodano.me"><img src="https://img.shields.io/badge/Portfolio-stevenbaltodano.me-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
