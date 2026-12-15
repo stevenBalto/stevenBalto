@@ -25,11 +25,10 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| 🤟 [**LESCOCam**](https://github.com/stevenBalto/lescocam) | Traduce señas de LESCO a texto y voz, 100% local | Python · OpenCV · MediaPipe |
 | 🍕 [**Rooster Pizza & Grill**](https://github.com/stevenBalto/backend-integradorIII) | App cliente, panel admin y kiosko + API REST ([frontend](https://github.com/stevenBalto/frontend-integradorIII)) | Laravel · PostgreSQL · Ionic · Angular |
 | 💬 [**WhatsApp API**](https://github.com/stevenBalto/whatsapp-api) | API para enviar mensajes con plantillas y envíos programados | Node · TypeScript |
-| 🤖 [**Guanacaste Bot**](https://github.com/stevenBalto/guanacaste-bot) | Encuentra negocios sin sitio web en Costa Rica | Python · Google Maps API |
 | 🏍️ [**Motomarcas CR**](https://github.com/stevenBalto/motomarcasCR) | Tienda web de motos con catálogo y filtros | React · Vite |
+| ♻️ [**RecyclePoints**](https://github.com/stevenBalto/RecyclePoints) | App móvil de puntos por reciclaje | Cordova · JavaScript |
 | 🧾 [**Facturación**](https://github.com/stevenBalto/facturacion) | Sistema de facturación con reportes | PHP · MySQL |
 
 ## 📊 Estadísticas
