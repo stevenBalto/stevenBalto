@@ -34,7 +34,7 @@
 | **Library Database System** | Desktop app to manage a library's catalog, loans and users | <img src="https://skillicons.dev/icons?i=java,mysql" height="22"/> | [Code](https://github.com/stevenBalto/library-db-system) |
 | **Personal Portfolio** | Responsive portfolio built from scratch, no frameworks | <img src="https://skillicons.dev/icons?i=html,css,js" height="22"/> | [Code](https://github.com/stevenBalto/steven.github.io) · [Live](https://stevenbaltodano.me) |
 | **RecyclePoints** | Mobile app that rewards recycling with points | <img src="https://skillicons.dev/icons?i=js,html" height="22"/> | [Code](https://github.com/stevenBalto/RecyclePoints) |
-| **CRM Bastos** | Team CRM for a local business: customers, sales and WhatsApp notifications (UTN Integrador I). Role: Backend, Frontend &amp; UX | <img src="https://skillicons.dev/icons?i=php,mysql,js,nodejs" height="22"/> | [Code](https://github.com/ChristianPC12/CRM_INTEGRADOR1) |
+| **CRM Bastos** | VIP customer CRM for restaurants: loyalty, analytics dashboard and WhatsApp integration (UTN Integrador I). Role: Backend, Frontend &amp; UX | <img src="https://skillicons.dev/icons?i=php,mysql,js,nodejs" height="22"/> | [Code](https://github.com/ChristianPC12/CRM_INTEGRADOR1) |
 
 ## Most used languages
 
