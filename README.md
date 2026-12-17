@@ -23,16 +23,18 @@
 
 ## Featured projects
 
-<img src="./featured-azure.svg" width="100%" alt="Azure Hybrid Infrastructure — UTN (private)"/>
+<img src="./featured-azure-v2.svg" width="100%" alt="Azure Hybrid Infrastructure — UTN (private)"/>
 
 
-| Project | Description | Stack |
-|---|---|---|
-| [**Rooster Pizza & Grill**](https://github.com/stevenBalto/backend-integradorIII) | Customer app, admin panel and self-service kiosk + REST API ([frontend](https://github.com/stevenBalto/frontend-integradorIII)) | <img src="https://skillicons.dev/icons?i=laravel,postgres,angular" height="22"/> |
-| [**WhatsApp API**](https://github.com/stevenBalto/whatsapp-api) | Send WhatsApp messages with templates and scheduled delivery | <img src="https://skillicons.dev/icons?i=nodejs,ts" height="22"/> |
-| [**Motomarcas CR**](https://github.com/stevenBalto/motomarcasCR) | Motorcycle store with catalog, filters and financing | <img src="https://skillicons.dev/icons?i=react,vite" height="22"/> |
-| [**RecyclePoints**](https://github.com/stevenBalto/RecyclePoints) | Mobile app that rewards recycling with points | <img src="https://skillicons.dev/icons?i=js,html" height="22"/> |
-| [**Invoicing System**](https://github.com/stevenBalto/facturacion) | Invoicing with customers, products and reports | <img src="https://skillicons.dev/icons?i=php,mysql" height="22"/> |
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **Rooster Pizza &amp; Grill** | Customer app, admin panel and self-service kiosk + REST API ([frontend](https://github.com/stevenBalto/frontend-integradorIII)) | <img src="https://skillicons.dev/icons?i=laravel,postgres,angular" height="22"/> | [Code](https://github.com/stevenBalto/backend-integradorIII) |
+| **Integral Detective Game** | Browser detective game with branching narrative: solve cases with calculus and logic | <img src="https://skillicons.dev/icons?i=js,html,css" height="22"/> | [Code](https://github.com/stevenBalto/MurderCalculoGame) · [Live](https://heartfelt-axolotl-8ba7bf.netlify.app/) |
+| **WhatsApp API** | Send WhatsApp messages with templates and scheduled delivery | <img src="https://skillicons.dev/icons?i=nodejs,ts" height="22"/> | [Code](https://github.com/stevenBalto/whatsapp-api) |
+| **Library Database System** | Desktop app to manage a library's catalog, loans and users | <img src="https://skillicons.dev/icons?i=java,mysql" height="22"/> | [Code](https://github.com/stevenBalto/library-db-system) |
+| **Personal Portfolio** | Responsive portfolio built from scratch, no frameworks | <img src="https://skillicons.dev/icons?i=html,css,js" height="22"/> | [Code](https://github.com/stevenBalto/steven.github.io) · [Live](https://stevenbaltodano.me) |
+| **RecyclePoints** | Mobile app that rewards recycling with points | <img src="https://skillicons.dev/icons?i=js,html" height="22"/> | [Code](https://github.com/stevenBalto/RecyclePoints) |
+| **Invoicing System** | Invoicing with customers, products and reports | <img src="https://skillicons.dev/icons?i=php,mysql" height="22"/> | [Code](https://github.com/stevenBalto/facturacion) |
 
 ## Most used languages
 
