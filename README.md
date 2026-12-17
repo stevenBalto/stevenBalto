@@ -23,6 +23,9 @@
 
 ## Featured projects
 
+<img src="./featured-azure.svg" width="100%" alt="Azure Hybrid Infrastructure — UTN (private)"/>
+
+
 | Project | Description | Stack |
 |---|---|---|
 | [**Rooster Pizza & Grill**](https://github.com/stevenBalto/backend-integradorIII) | Customer app, admin panel and self-service kiosk + REST API ([frontend](https://github.com/stevenBalto/frontend-integradorIII)) | <img src="https://skillicons.dev/icons?i=laravel,postgres,angular" height="22"/> |
