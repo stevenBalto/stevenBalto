@@ -4,6 +4,7 @@
 
 
 <a href="https://stevenbaltodano.me"><img src="https://img.shields.io/badge/Portfolio-stevenbaltodano.me-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/steven-baltodano-293455333"><img src="https://img.shields.io/badge/LinkedIn-Steven%20Baltodano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
 
@@ -46,6 +47,7 @@
 
 <p align="center">
   <a href="https://stevenbaltodano.me"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=3fb950"/></a>
+  <a href="https://www.linkedin.com/in/steven-baltodano-293455333"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
   <a href="https://github.com/stevenBalto"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
